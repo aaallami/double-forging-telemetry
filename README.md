@@ -1,6 +1,6 @@
 # double-forging-telemetry
 
-Code for the paper "Mitigating Double-Forging Attacks on Oilfield Wireless Telemetry" (A. Allami and M. S. Aljumaily, submitted to IEEE Access). It reproduces every simulation table and figure in the paper, along with the validation on public datasets.
+Code for the paper "Mitigating Double-Forging Attacks on Oilfield Wireless Telemetry" (A. Allami and M. S. Aljumaily, submitted to IEEE Access). It contains the simulation code and the validation on public datasets.
 
 ## Overview
 
@@ -19,15 +19,15 @@ The simulated channel is a 915 MHz, 16-subcarrier multipath model. The full list
 
 ```
 xlayer/
-    sim.py          channel, plant, attackers, per-packet detection (Tables II-III)
-    exposure.py     CUSUM detection and containment policies (Tables IV-V)
-    hitandrun.py    hit-and-run attacker (Table VI)
+    sim.py          channel, plant, attackers, per-packet detection
+    exposure.py     CUSUM detection and containment policies
+    hitandrun.py    hit-and-run attacker
 validation/
     hai.py          process-layer detector on HAI 21.03
     csi.py          CSI detector on measured Intel 5300 CSI
     sim_reference.py  simulated curves for comparison
 plots/              figure scripts
-figures/            pre-rendered figures, numbered as in the paper
+figures/            pre-rendered figures
 ```
 
 ## Installation
@@ -44,7 +44,7 @@ Run all commands from the repository root, so that `xlayer` and `validation` are
 
 ## Usage
 
-To produce the simulation results and Figs. 1-4 and 7-9 in `results/`, run:
+To run the simulation and write its outputs to `results/`, run:
 
 ```
 make
@@ -63,20 +63,7 @@ python plots/hitandrun.py results
 
 Run the three `xlayer` modules in this order, because `exposure` imports `sim` and `hitandrun` reads `exposure_results.json`. All seeds are fixed.
 
-The figure scripts leave the "Fig. N" titles off, since the numbering is set by the LaTeX captions. Add `--titles` to put them back (for example, `python plots/simulation.py results --titles`).
-
-| Output | Paper |
-|---|---|
-| `results.json` | Tables II, III |
-| `fig01_attack_classes.png` ... `fig04_robustness.png` | Figs. 1-4 |
-| `validation/hai_results.json`, `validation/csi_results.json` | Section VI-E |
-| `validation/fig05_csi_measured.png`, `validation/fig06_hai_residuals.png` | Figs. 5, 6 |
-| `exposure_results.json` | Tables IV, V |
-| `fig07_sequential_delay.png`, `fig08_policy_tradeoff.png` | Figs. 7, 8 |
-| `hitandrun_results.json` | Table VI |
-| `fig09_hit_and_run.png` | Fig. 9 |
-
-The published numbers were generated with Python 3.13, numpy 2.5 and scipy 1.18. With older scipy releases, a few values of the Bessel-function curve in `results.json` differ at about 1e-16.
+Tested with Python 3.13, numpy 2.5 and scipy 1.18.
 
 ## Public-data validation
 
