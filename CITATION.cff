@@ -4,6 +4,8 @@ title: "double-forging-telemetry"
 authors:
   - family-names: Allami
     given-names: Ali
+  - family-names: Aljumaily
+    given-names: Mustafa S.
 license: MIT
 repository-code: "https://github.com/aaallami/double-forging-telemetry"
 preferred-citation:
@@ -12,6 +14,8 @@ preferred-citation:
   authors:
     - family-names: Allami
       given-names: Ali
+    - family-names: Aljumaily
+      given-names: Mustafa S.
   journal: "IEEE Access"
   year: 2026
   status: submitted
