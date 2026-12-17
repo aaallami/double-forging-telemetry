@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "double-forging-telemetry"
+authors:
+  - family-names: Allami
+    given-names: Ali
+license: MIT
+repository-code: "https://github.com/aaallami/double-forging-telemetry"
+preferred-citation:
+  type: article
+  title: "Mitigating Double-Forging Attacks on Oilfield Wireless Telemetry"
+  authors:
+    - family-names: Allami
+      given-names: Ali
+  journal: "IEEE Access"
+  year: 2026
+  status: submitted
