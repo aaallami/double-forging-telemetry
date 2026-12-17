@@ -3,9 +3,13 @@ message: "If you use this code, please cite the paper below."
 title: "double-forging-telemetry"
 authors:
   - family-names: Allami
-    given-names: Ali
+    given-names: Ali Ataeemh
+  - family-names: Mnati
+    given-names: Mustafa N.
   - family-names: Aljumaily
     given-names: Mustafa S.
+  - family-names: Abdulla
+    given-names: Shahab
 license: MIT
 repository-code: "https://github.com/aaallami/double-forging-telemetry"
 preferred-citation:
@@ -13,9 +17,13 @@ preferred-citation:
   title: "Mitigating Double-Forging Attacks on Oilfield Wireless Telemetry"
   authors:
     - family-names: Allami
-      given-names: Ali
+      given-names: Ali Ataeemh
+    - family-names: Mnati
+      given-names: Mustafa N.
     - family-names: Aljumaily
       given-names: Mustafa S.
+    - family-names: Abdulla
+      given-names: Shahab
   journal: "IEEE Access"
   year: 2026
   status: submitted

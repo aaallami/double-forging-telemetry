@@ -1,6 +1,6 @@
 # double-forging-telemetry
 
-Code for the paper "Mitigating Double-Forging Attacks on Oilfield Wireless Telemetry" (A. Allami and M. S. Aljumaily, submitted to IEEE Access). It contains the simulation code and the validation on public datasets.
+Code for the paper "Mitigating Double-Forging Attacks on Oilfield Wireless Telemetry" (A. A. Allami, M. N. Mnati, M. S. Aljumaily and S. Abdulla, submitted to IEEE Access). It contains the simulation code and the validation on public datasets.
 
 ## Overview
 
@@ -91,7 +91,7 @@ python plots/validation.py results/validation
 
 ```bibtex
 @article{allami2026doubleforging,
-  author  = {Allami, Ali and Aljumaily, Mustafa S.},
+  author  = {Allami, Ali Ataeemh and Mnati, Mustafa N. and Aljumaily, Mustafa S. and Abdulla, Shahab},
   title   = {Mitigating Double-Forging Attacks on Oilfield Wireless Telemetry},
   journal = {IEEE Access},
   year    = {2026},
